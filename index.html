@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Chalenge</title>
+  </head>
+  <style>
+    * {
+      box-sizing: border-box;
+      padding: 0;
+      margin: 0;
+    }
+    body {
+      background-color: #aaa;
+    }
+    .container {
+      padding-left: 1.5rem;
+
+      margin-left: auto;
+      margin-right: auto;
+      display: flex;
+      align-items: center;
+    }
+    .user {
+      margin-top: 35px;
+    }
+    .user .cont {
+      cursor: pointer;
+      padding: 5px 8px;
+      border-right: 2px solid red;
+      background-color: #fff;
+      text-align: start;
+      border-radius: 50px;
+      margin-bottom: 10px;
+    }
+    .user .cont.active,
+    .user .cont:focus,
+    .user .cont:hover {
+      border-right: 2px solid rgb(38, 0, 254);
+      background-color: #e2dddd;
+    }
+    .user .cont p {
+      margin-left: 5px;
+    }
+
+    .user .cont h4 {
+      padding: 0 8px;
+    }
+
+    .content {
+      background-color: #fff;
+      text-align: start;
+      margin-left: 1.5rem;
+      height: 100vh;
+      overflow-y: auto;
+    }
+    .content .posts {
+      margin: 0 50px;
+      font-weight: bold;
+      margin-top: 5px;
+      background-color: #e2dddd;
+      padding: 5px;
+      white-space: wrap;
+      border-radius: 10px;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="user"></div>
+      <div class="content"></div>
+    </div>
+    <script src="./node_modules/axios/dist/axios.min.js"></script>
+    <script src="async-await.js"></script>
+  </body>
+</html>
